@@ -33,6 +33,16 @@ public class Estoque {
     }
 
     public Produto encontrarProdutoMaisCaro() {
-        return null;
+        if (produtos.isEmpty()) {
+            return null;
+        }
+        Produto maisCaro = produtos.get(0);
+        for (Produto produto : produtos) {
+
+            if (produto.getPreco() > maisCaro.getPreco()) {
+                maisCaro = produto;
+            }
+        }
+        return maisCaro;
     }
 }

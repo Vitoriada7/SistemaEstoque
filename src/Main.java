@@ -21,5 +21,10 @@ public class Main {
         } else {
             System.out.println("Produto não encontrado.");
         }
+
+        Produto maisCaro = estoque.encontrarProdutoMaisCaro();
+
+        System.out.println("Produto mais caro:");
+        System.out.println(maisCaro);
     }
 }
