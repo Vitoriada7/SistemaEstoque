@@ -17,6 +17,12 @@ public class Estoque {
     }
 
     public Produto buscarProduto(String nome) {
+        for (Produto produto : produtos) {
+
+            if (produto.getNome().equalsIgnoreCase(nome)) {
+                return produto;
+            }
+        }
         return null;
     }
 

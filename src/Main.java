@@ -12,5 +12,14 @@ public class Main {
 
         System.out.println("Produtos adicionados com sucesso!");
         System.out.println(p3 + " " + p4);
+
+        Produto encontrado = estoque.buscarProduto("Mouse");
+
+        if (encontrado != null) {
+            System.out.println("Produto encontrado:");
+            System.out.println(encontrado);
+        } else {
+            System.out.println("Produto não encontrado.");
+        }
     }
 }
