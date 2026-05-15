@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
+
         Estoque estoque = new Estoque();
 
         Produto p1 = new Produto("Mouse", 80.0);
@@ -11,5 +12,14 @@ public class Main {
         System.out.println("Produtos adicionados com sucesso!");
 
         estoque.listarProdutos();
+
+        Produto encontrado = estoque.buscarProduto("Mouse");
+
+        if (encontrado != null) {
+            System.out.println("Produto encontrado:");
+            System.out.println(encontrado);
+        } else {
+            System.out.println("Produto não encontrado.");
+        }
     }
 }
