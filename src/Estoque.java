@@ -13,7 +13,13 @@ public class Estoque {
     }
 
     public void listarProdutos() {
-
+        if (produtos.isEmpty()) {
+            System.out.println("Nenhum produto cadastrado.");
+        } else {
+            for (Produto produto : produtos) {
+                System.out.println(produto);
+            }
+        }
     }
 
     public Produto buscarProduto(String nome) {
